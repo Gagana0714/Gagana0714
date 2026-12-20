@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**Gagana0714/Gagana0714** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gagana! 👋
 
-Here are some ideas to get you started:
+### First-Year Computer Science Engineering Student | Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm currently exploring the world of software development and building my skills one project at a time.
+
+## 🚀 About Me
+
+- 🎓 First-Year CSE Student
+- 📱 Currently learning Flutter and Dart
+- 💻 Learning C Programming and problem-solving
+- 🌱 Exploring app development and software engineering
+- 🎯 Goal: Become a skilled software engineer
+- 🔍 Interested in internships, hackathons and open-source projects
+
+## 🛠️ Skills I'm Learning
+
+- C Programming
+- Dart
+- Flutter
+- Git & GitHub
+- UI/UX Design
+
+## 📂 My Projects
+
+*Projects will be added here as I build and improve them.*
+
+## 📈 Current Goals
+
+- Strengthen programming fundamentals
+- Build practical Flutter applications
+- Learn Data Structures and Algorithms
+- Contribute to open-source projects
+- Prepare for software development internships
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/gagana-e-k07021403)
+- GitHub: [My GitHub](https://github.com/Gagana0714)
+
+---
+
+⭐ Thanks for visiting my profile!
