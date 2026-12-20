@@ -38,7 +38,7 @@ I'm currently exploring the world of software development and building my skills
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/gagana-e-k07021403)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/gagana-e-k07021403/)
 - GitHub: [My GitHub](https://github.com/Gagana0714)
 
 ---
